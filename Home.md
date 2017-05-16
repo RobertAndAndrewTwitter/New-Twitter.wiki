@@ -1,6 +1,6 @@
 Welcome to the New Twitter!
 
-We hope you enjoy the best social media website of all time. All our users agree that they love New Twitter. We hope you do too.
+We hope you enjoy the best social media website of all time. All our users agree that they love New Twitter (they have to because they are under contract but that doesn't matter). We hope you do too.
 
 The coding geniuses behind New Twitter are Andrew Downing and Robert Peri.
 
